@@ -1,0 +1,7 @@
+{
+  "name": "VoxGuard: AI Voice Detector",
+  "description": "A high-precision forensic tool for detecting AI-generated speech across five major languages including Tamil, English, Hindi, Malayalam, and Telugu, powered by Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
